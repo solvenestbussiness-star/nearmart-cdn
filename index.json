@@ -1,0 +1,1138 @@
+{
+ "name": "NearMart CDN",
+ "base_url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main",
+ "pages_url": "https://solvenestbussiness-star.github.io/nearmart-cdn",
+ "count": 226,
+ "files": [
+  {
+   "path": "brand/icon-background.png",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/brand/icon-background.png",
+   "bytes": 5336
+  },
+  {
+   "path": "brand/icon-foreground.png",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/brand/icon-foreground.png",
+   "bytes": 54255
+  },
+  {
+   "path": "brand/icon-only.png",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/brand/icon-only.png",
+   "bytes": 75791
+  },
+  {
+   "path": "brand/logo-app.png",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/brand/logo-app.png",
+   "bytes": 3106
+  },
+  {
+   "path": "brand/splash-dark.png",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/brand/splash-dark.png",
+   "bytes": 131901
+  },
+  {
+   "path": "brand/splash.png",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/brand/splash.png",
+   "bytes": 131901
+  },
+  {
+   "path": "icons/apple-touch-icon.png",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/icons/apple-touch-icon.png",
+   "bytes": 6827
+  },
+  {
+   "path": "icons/favicon-16.png",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/icons/favicon-16.png",
+   "bytes": 415
+  },
+  {
+   "path": "icons/favicon-32.png",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/icons/favicon-32.png",
+   "bytes": 916
+  },
+  {
+   "path": "icons/favicon-48.png",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/icons/favicon-48.png",
+   "bytes": 1463
+  },
+  {
+   "path": "icons/favicon-nearmart.ico",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/icons/favicon-nearmart.ico",
+   "bytes": 5105
+  },
+  {
+   "path": "icons/favicon.ico",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/icons/favicon.ico",
+   "bytes": 30264
+  },
+  {
+   "path": "icons/icon-192.png",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/icons/icon-192.png",
+   "bytes": 7463
+  },
+  {
+   "path": "icons/icon-512.png",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/icons/icon-512.png",
+   "bytes": 27217
+  },
+  {
+   "path": "icons/icon-maskable-512.png",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/icons/icon-maskable-512.png",
+   "bytes": 20553
+  },
+  {
+   "path": "icons/logo.png",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/icons/logo.png",
+   "bytes": 31715
+  },
+  {
+   "path": "panel/products/a4-paper-ream-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/a4-paper-ream-sm.webp",
+   "bytes": 1386
+  },
+  {
+   "path": "panel/products/adhesive-bandages-10-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/adhesive-bandages-10-sm.webp",
+   "bytes": 10096
+  },
+  {
+   "path": "panel/products/apples-1kg-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/apples-1kg-sm.webp",
+   "bytes": 8542
+  },
+  {
+   "path": "panel/products/ball-pens-10-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/ball-pens-10-sm.webp",
+   "bytes": 7960
+  },
+  {
+   "path": "panel/products/bananas-dozen-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/bananas-dozen-sm.webp",
+   "bytes": 6662
+  },
+  {
+   "path": "panel/products/baseball-cap-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/baseball-cap-sm.webp",
+   "bytes": 2664
+  },
+  {
+   "path": "panel/products/basmati-rice-1kg-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/basmati-rice-1kg-sm.webp",
+   "bytes": 11712
+  },
+  {
+   "path": "panel/products/bluetooth-speaker-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/bluetooth-speaker-sm.webp",
+   "bytes": 13132
+  },
+  {
+   "path": "panel/products/bucket-15l-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/bucket-15l-sm.webp",
+   "bytes": 4804
+  },
+  {
+   "path": "panel/products/capsicum-500g-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/capsicum-500g-sm.webp",
+   "bytes": 6170
+  },
+  {
+   "path": "panel/products/carrot-500g-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/carrot-500g-sm.webp",
+   "bytes": 12250
+  },
+  {
+   "path": "panel/products/cauliflower-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/cauliflower-sm.webp",
+   "bytes": 10546
+  },
+  {
+   "path": "panel/products/classic-cotton-t-shirt-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/classic-cotton-t-shirt-sm.webp",
+   "bytes": 2134
+  },
+  {
+   "path": "panel/products/cotton-roll-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/cotton-roll-sm.webp",
+   "bytes": 1782
+  },
+  {
+   "path": "panel/products/detergent-1kg-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/detergent-1kg-sm.webp",
+   "bytes": 18284
+  },
+  {
+   "path": "panel/products/digital-thermometer-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/digital-thermometer-sm.webp",
+   "bytes": 2484
+  },
+  {
+   "path": "panel/products/everyday-sneakers-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/everyday-sneakers-sm.webp",
+   "bytes": 4082
+  },
+  {
+   "path": "panel/products/fast-charger-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/fast-charger-sm.webp",
+   "bytes": 1422
+  },
+  {
+   "path": "panel/products/fleece-hoodie-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/fleece-hoodie-sm.webp",
+   "bytes": 3588
+  },
+  {
+   "path": "panel/products/geometry-box-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/geometry-box-sm.webp",
+   "bytes": 6922
+  },
+  {
+   "path": "panel/products/glucose-biscuits-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/glucose-biscuits-sm.webp",
+   "bytes": 13942
+  },
+  {
+   "path": "panel/products/grapes-500g-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/grapes-500g-sm.webp",
+   "bytes": 7158
+  },
+  {
+   "path": "panel/products/gulab-jamun-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/gulab-jamun-sm.webp",
+   "bytes": 6704
+  },
+  {
+   "path": "panel/products/hand-sanitizer-100ml-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/hand-sanitizer-100ml-sm.webp",
+   "bytes": 8810
+  },
+  {
+   "path": "panel/products/highlighters-4-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/highlighters-4-sm.webp",
+   "bytes": 3844
+  },
+  {
+   "path": "panel/products/jalebi-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/jalebi-sm.webp",
+   "bytes": 10834
+  },
+  {
+   "path": "panel/products/kaju-katli-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/kaju-katli-sm.webp",
+   "bytes": 6792
+  },
+  {
+   "path": "panel/products/kesar-peda-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/kesar-peda-sm.webp",
+   "bytes": 8706
+  },
+  {
+   "path": "panel/products/kurta-set-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/kurta-set-sm.webp",
+   "bytes": 12340
+  },
+  {
+   "path": "panel/products/lady-finger-500g-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/lady-finger-500g-sm.webp",
+   "bytes": 8726
+  },
+  {
+   "path": "panel/products/led-bulb-9w-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/led-bulb-9w-sm.webp",
+   "bytes": 1358
+  },
+  {
+   "path": "panel/products/milk-500ml-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/milk-500ml-sm.webp",
+   "bytes": 11492
+  },
+  {
+   "path": "panel/products/motichoor-laddu-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/motichoor-laddu-sm.webp",
+   "bytes": 7650
+  },
+  {
+   "path": "panel/products/notebook-a4-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/notebook-a4-sm.webp",
+   "bytes": 3598
+  },
+  {
+   "path": "panel/products/onion-1kg-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/onion-1kg-sm.webp",
+   "bytes": 7274
+  },
+  {
+   "path": "panel/products/oranges-1kg-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/oranges-1kg-sm.webp",
+   "bytes": 7826
+  },
+  {
+   "path": "panel/products/ors-sachet-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/ors-sachet-sm.webp",
+   "bytes": 12826
+  },
+  {
+   "path": "panel/products/papaya-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/papaya-sm.webp",
+   "bytes": 7654
+  },
+  {
+   "path": "panel/products/pomegranate-1kg-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/pomegranate-1kg-sm.webp",
+   "bytes": 12564
+  },
+  {
+   "path": "panel/products/potato-1kg-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/potato-1kg-sm.webp",
+   "bytes": 7166
+  },
+  {
+   "path": "panel/products/power-bank-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/power-bank-sm.webp",
+   "bytes": 2768
+  },
+  {
+   "path": "panel/products/rasgulla-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/rasgulla-sm.webp",
+   "bytes": 4758
+  },
+  {
+   "path": "panel/products/rasmalai-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/rasmalai-sm.webp",
+   "bytes": 8180
+  },
+  {
+   "path": "panel/products/slim-fit-jeans-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/slim-fit-jeans-sm.webp",
+   "bytes": 3612
+  },
+  {
+   "path": "panel/products/soan-papdi-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/soan-papdi-sm.webp",
+   "bytes": 11012
+  },
+  {
+   "path": "panel/products/soap-3-pack-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/soap-3-pack-sm.webp",
+   "bytes": 10658
+  },
+  {
+   "path": "panel/products/spinach-bunch-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/spinach-bunch-sm.webp",
+   "bytes": 7988
+  },
+  {
+   "path": "panel/products/sticky-notes-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/sticky-notes-sm.webp",
+   "bytes": 4032
+  },
+  {
+   "path": "panel/products/sunflower-oil-1l-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/sunflower-oil-1l-sm.webp",
+   "bytes": 13300
+  },
+  {
+   "path": "panel/products/tea-250g-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/tea-250g-sm.webp",
+   "bytes": 20472
+  },
+  {
+   "path": "panel/products/tomato-1kg-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/tomato-1kg-sm.webp",
+   "bytes": 6226
+  },
+  {
+   "path": "panel/products/toor-dal-1kg-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/toor-dal-1kg-sm.webp",
+   "bytes": 13042
+  },
+  {
+   "path": "panel/products/toothpaste-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/toothpaste-sm.webp",
+   "bytes": 2842
+  },
+  {
+   "path": "panel/products/usb-c-cable-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/usb-c-cable-sm.webp",
+   "bytes": 7532
+  },
+  {
+   "path": "panel/products/vitamin-c-chewables-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/vitamin-c-chewables-sm.webp",
+   "bytes": 5098
+  },
+  {
+   "path": "panel/products/water-bottle-1l-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/water-bottle-1l-sm.webp",
+   "bytes": 1700
+  },
+  {
+   "path": "panel/products/wireless-earbuds-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/wireless-earbuds-sm.webp",
+   "bytes": 3838
+  },
+  {
+   "path": "panel/products/wireless-mouse-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/products/wireless-mouse-sm.webp",
+   "bytes": 3488
+  },
+  {
+   "path": "panel/shops/electronics.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/shops/electronics.webp",
+   "bytes": 6764
+  },
+  {
+   "path": "panel/shops/fashion.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/shops/fashion.webp",
+   "bytes": 5700
+  },
+  {
+   "path": "panel/shops/food.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/shops/food.webp",
+   "bytes": 7440
+  },
+  {
+   "path": "panel/shops/fruit.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/shops/fruit.webp",
+   "bytes": 9862
+  },
+  {
+   "path": "panel/shops/general.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/shops/general.webp",
+   "bytes": 8890
+  },
+  {
+   "path": "panel/shops/grocery.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/shops/grocery.webp",
+   "bytes": 7974
+  },
+  {
+   "path": "panel/shops/medical.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/shops/medical.webp",
+   "bytes": 6050
+  },
+  {
+   "path": "panel/shops/stationery.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/panel/shops/stationery.webp",
+   "bytes": 8288
+  },
+  {
+   "path": "products/a4-paper-ream-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/a4-paper-ream-sm.webp",
+   "bytes": 1386
+  },
+  {
+   "path": "products/a4-paper-ream.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/a4-paper-ream.webp",
+   "bytes": 3498
+  },
+  {
+   "path": "products/adhesive-bandages-10-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/adhesive-bandages-10-sm.webp",
+   "bytes": 10096
+  },
+  {
+   "path": "products/adhesive-bandages-10.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/adhesive-bandages-10.webp",
+   "bytes": 27204
+  },
+  {
+   "path": "products/apples-1kg-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/apples-1kg-sm.webp",
+   "bytes": 8542
+  },
+  {
+   "path": "products/apples-1kg.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/apples-1kg.webp",
+   "bytes": 30036
+  },
+  {
+   "path": "products/ball-pens-10-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/ball-pens-10-sm.webp",
+   "bytes": 7960
+  },
+  {
+   "path": "products/ball-pens-10.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/ball-pens-10.webp",
+   "bytes": 21494
+  },
+  {
+   "path": "products/bananas-dozen-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/bananas-dozen-sm.webp",
+   "bytes": 6662
+  },
+  {
+   "path": "products/bananas-dozen.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/bananas-dozen.webp",
+   "bytes": 18382
+  },
+  {
+   "path": "products/baseball-cap-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/baseball-cap-sm.webp",
+   "bytes": 2664
+  },
+  {
+   "path": "products/baseball-cap.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/baseball-cap.webp",
+   "bytes": 9934
+  },
+  {
+   "path": "products/basmati-rice-1kg-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/basmati-rice-1kg-sm.webp",
+   "bytes": 11712
+  },
+  {
+   "path": "products/basmati-rice-1kg.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/basmati-rice-1kg.webp",
+   "bytes": 34884
+  },
+  {
+   "path": "products/bluetooth-speaker-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/bluetooth-speaker-sm.webp",
+   "bytes": 13132
+  },
+  {
+   "path": "products/bluetooth-speaker.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/bluetooth-speaker.webp",
+   "bytes": 45324
+  },
+  {
+   "path": "products/bucket-15l-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/bucket-15l-sm.webp",
+   "bytes": 4804
+  },
+  {
+   "path": "products/bucket-15l.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/bucket-15l.webp",
+   "bytes": 11332
+  },
+  {
+   "path": "products/capsicum-500g-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/capsicum-500g-sm.webp",
+   "bytes": 6170
+  },
+  {
+   "path": "products/capsicum-500g.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/capsicum-500g.webp",
+   "bytes": 15134
+  },
+  {
+   "path": "products/carrot-500g-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/carrot-500g-sm.webp",
+   "bytes": 12250
+  },
+  {
+   "path": "products/carrot-500g.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/carrot-500g.webp",
+   "bytes": 35660
+  },
+  {
+   "path": "products/cauliflower-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/cauliflower-sm.webp",
+   "bytes": 10546
+  },
+  {
+   "path": "products/cauliflower.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/cauliflower.webp",
+   "bytes": 29964
+  },
+  {
+   "path": "products/classic-cotton-t-shirt-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/classic-cotton-t-shirt-sm.webp",
+   "bytes": 2134
+  },
+  {
+   "path": "products/classic-cotton-t-shirt.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/classic-cotton-t-shirt.webp",
+   "bytes": 6222
+  },
+  {
+   "path": "products/cotton-roll-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/cotton-roll-sm.webp",
+   "bytes": 1782
+  },
+  {
+   "path": "products/cotton-roll.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/cotton-roll.webp",
+   "bytes": 4914
+  },
+  {
+   "path": "products/detergent-1kg-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/detergent-1kg-sm.webp",
+   "bytes": 18284
+  },
+  {
+   "path": "products/detergent-1kg.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/detergent-1kg.webp",
+   "bytes": 52376
+  },
+  {
+   "path": "products/digital-thermometer-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/digital-thermometer-sm.webp",
+   "bytes": 2484
+  },
+  {
+   "path": "products/digital-thermometer.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/digital-thermometer.webp",
+   "bytes": 6190
+  },
+  {
+   "path": "products/everyday-sneakers-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/everyday-sneakers-sm.webp",
+   "bytes": 4082
+  },
+  {
+   "path": "products/everyday-sneakers.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/everyday-sneakers.webp",
+   "bytes": 11800
+  },
+  {
+   "path": "products/fast-charger-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/fast-charger-sm.webp",
+   "bytes": 1422
+  },
+  {
+   "path": "products/fast-charger.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/fast-charger.webp",
+   "bytes": 3498
+  },
+  {
+   "path": "products/fleece-hoodie-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/fleece-hoodie-sm.webp",
+   "bytes": 3588
+  },
+  {
+   "path": "products/fleece-hoodie.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/fleece-hoodie.webp",
+   "bytes": 11756
+  },
+  {
+   "path": "products/geometry-box-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/geometry-box-sm.webp",
+   "bytes": 6922
+  },
+  {
+   "path": "products/geometry-box.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/geometry-box.webp",
+   "bytes": 21240
+  },
+  {
+   "path": "products/glucose-biscuits-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/glucose-biscuits-sm.webp",
+   "bytes": 13942
+  },
+  {
+   "path": "products/glucose-biscuits.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/glucose-biscuits.webp",
+   "bytes": 33464
+  },
+  {
+   "path": "products/grapes-500g-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/grapes-500g-sm.webp",
+   "bytes": 7158
+  },
+  {
+   "path": "products/grapes-500g.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/grapes-500g.webp",
+   "bytes": 16928
+  },
+  {
+   "path": "products/gulab-jamun-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/gulab-jamun-sm.webp",
+   "bytes": 6704
+  },
+  {
+   "path": "products/gulab-jamun.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/gulab-jamun.webp",
+   "bytes": 22208
+  },
+  {
+   "path": "products/hand-sanitizer-100ml-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/hand-sanitizer-100ml-sm.webp",
+   "bytes": 8810
+  },
+  {
+   "path": "products/hand-sanitizer-100ml.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/hand-sanitizer-100ml.webp",
+   "bytes": 27856
+  },
+  {
+   "path": "products/highlighters-4-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/highlighters-4-sm.webp",
+   "bytes": 3844
+  },
+  {
+   "path": "products/highlighters-4.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/highlighters-4.webp",
+   "bytes": 9050
+  },
+  {
+   "path": "products/jalebi-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/jalebi-sm.webp",
+   "bytes": 10834
+  },
+  {
+   "path": "products/jalebi.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/jalebi.webp",
+   "bytes": 35700
+  },
+  {
+   "path": "products/kaju-katli-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/kaju-katli-sm.webp",
+   "bytes": 6792
+  },
+  {
+   "path": "products/kaju-katli.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/kaju-katli.webp",
+   "bytes": 22606
+  },
+  {
+   "path": "products/kesar-peda-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/kesar-peda-sm.webp",
+   "bytes": 8706
+  },
+  {
+   "path": "products/kesar-peda.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/kesar-peda.webp",
+   "bytes": 24988
+  },
+  {
+   "path": "products/kurta-set-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/kurta-set-sm.webp",
+   "bytes": 12340
+  },
+  {
+   "path": "products/kurta-set.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/kurta-set.webp",
+   "bytes": 44074
+  },
+  {
+   "path": "products/lady-finger-500g-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/lady-finger-500g-sm.webp",
+   "bytes": 8726
+  },
+  {
+   "path": "products/lady-finger-500g.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/lady-finger-500g.webp",
+   "bytes": 24830
+  },
+  {
+   "path": "products/led-bulb-9w-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/led-bulb-9w-sm.webp",
+   "bytes": 1358
+  },
+  {
+   "path": "products/led-bulb-9w.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/led-bulb-9w.webp",
+   "bytes": 3168
+  },
+  {
+   "path": "products/milk-500ml-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/milk-500ml-sm.webp",
+   "bytes": 11492
+  },
+  {
+   "path": "products/milk-500ml.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/milk-500ml.webp",
+   "bytes": 28162
+  },
+  {
+   "path": "products/motichoor-laddu-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/motichoor-laddu-sm.webp",
+   "bytes": 7650
+  },
+  {
+   "path": "products/motichoor-laddu.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/motichoor-laddu.webp",
+   "bytes": 22804
+  },
+  {
+   "path": "products/notebook-a4-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/notebook-a4-sm.webp",
+   "bytes": 3598
+  },
+  {
+   "path": "products/notebook-a4.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/notebook-a4.webp",
+   "bytes": 18428
+  },
+  {
+   "path": "products/onion-1kg-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/onion-1kg-sm.webp",
+   "bytes": 7274
+  },
+  {
+   "path": "products/onion-1kg.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/onion-1kg.webp",
+   "bytes": 24410
+  },
+  {
+   "path": "products/oranges-1kg-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/oranges-1kg-sm.webp",
+   "bytes": 7826
+  },
+  {
+   "path": "products/oranges-1kg.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/oranges-1kg.webp",
+   "bytes": 25208
+  },
+  {
+   "path": "products/ors-sachet-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/ors-sachet-sm.webp",
+   "bytes": 12826
+  },
+  {
+   "path": "products/ors-sachet.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/ors-sachet.webp",
+   "bytes": 31448
+  },
+  {
+   "path": "products/papaya-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/papaya-sm.webp",
+   "bytes": 7654
+  },
+  {
+   "path": "products/papaya.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/papaya.webp",
+   "bytes": 21384
+  },
+  {
+   "path": "products/pomegranate-1kg-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/pomegranate-1kg-sm.webp",
+   "bytes": 12564
+  },
+  {
+   "path": "products/pomegranate-1kg.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/pomegranate-1kg.webp",
+   "bytes": 37494
+  },
+  {
+   "path": "products/potato-1kg-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/potato-1kg-sm.webp",
+   "bytes": 7166
+  },
+  {
+   "path": "products/potato-1kg.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/potato-1kg.webp",
+   "bytes": 22676
+  },
+  {
+   "path": "products/power-bank-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/power-bank-sm.webp",
+   "bytes": 2768
+  },
+  {
+   "path": "products/power-bank.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/power-bank.webp",
+   "bytes": 6872
+  },
+  {
+   "path": "products/rasgulla-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/rasgulla-sm.webp",
+   "bytes": 4758
+  },
+  {
+   "path": "products/rasgulla.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/rasgulla.webp",
+   "bytes": 14020
+  },
+  {
+   "path": "products/rasmalai-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/rasmalai-sm.webp",
+   "bytes": 8180
+  },
+  {
+   "path": "products/rasmalai.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/rasmalai.webp",
+   "bytes": 21324
+  },
+  {
+   "path": "products/slim-fit-jeans-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/slim-fit-jeans-sm.webp",
+   "bytes": 3612
+  },
+  {
+   "path": "products/slim-fit-jeans.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/slim-fit-jeans.webp",
+   "bytes": 17210
+  },
+  {
+   "path": "products/soan-papdi-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/soan-papdi-sm.webp",
+   "bytes": 11012
+  },
+  {
+   "path": "products/soan-papdi.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/soan-papdi.webp",
+   "bytes": 31694
+  },
+  {
+   "path": "products/soap-3-pack-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/soap-3-pack-sm.webp",
+   "bytes": 10658
+  },
+  {
+   "path": "products/soap-3-pack.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/soap-3-pack.webp",
+   "bytes": 30206
+  },
+  {
+   "path": "products/spinach-bunch-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/spinach-bunch-sm.webp",
+   "bytes": 7988
+  },
+  {
+   "path": "products/spinach-bunch.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/spinach-bunch.webp",
+   "bytes": 23096
+  },
+  {
+   "path": "products/sticky-notes-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/sticky-notes-sm.webp",
+   "bytes": 4032
+  },
+  {
+   "path": "products/sticky-notes.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/sticky-notes.webp",
+   "bytes": 10754
+  },
+  {
+   "path": "products/sunflower-oil-1l-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/sunflower-oil-1l-sm.webp",
+   "bytes": 13300
+  },
+  {
+   "path": "products/sunflower-oil-1l.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/sunflower-oil-1l.webp",
+   "bytes": 26234
+  },
+  {
+   "path": "products/tea-250g-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/tea-250g-sm.webp",
+   "bytes": 20472
+  },
+  {
+   "path": "products/tea-250g.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/tea-250g.webp",
+   "bytes": 60282
+  },
+  {
+   "path": "products/tomato-1kg-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/tomato-1kg-sm.webp",
+   "bytes": 6226
+  },
+  {
+   "path": "products/tomato-1kg.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/tomato-1kg.webp",
+   "bytes": 16302
+  },
+  {
+   "path": "products/toor-dal-1kg-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/toor-dal-1kg-sm.webp",
+   "bytes": 13042
+  },
+  {
+   "path": "products/toor-dal-1kg.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/toor-dal-1kg.webp",
+   "bytes": 36058
+  },
+  {
+   "path": "products/toothpaste-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/toothpaste-sm.webp",
+   "bytes": 2842
+  },
+  {
+   "path": "products/toothpaste.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/toothpaste.webp",
+   "bytes": 6750
+  },
+  {
+   "path": "products/usb-c-cable-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/usb-c-cable-sm.webp",
+   "bytes": 7532
+  },
+  {
+   "path": "products/usb-c-cable.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/usb-c-cable.webp",
+   "bytes": 20692
+  },
+  {
+   "path": "products/vitamin-c-chewables-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/vitamin-c-chewables-sm.webp",
+   "bytes": 5098
+  },
+  {
+   "path": "products/vitamin-c-chewables.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/vitamin-c-chewables.webp",
+   "bytes": 14412
+  },
+  {
+   "path": "products/water-bottle-1l-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/water-bottle-1l-sm.webp",
+   "bytes": 1700
+  },
+  {
+   "path": "products/water-bottle-1l.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/water-bottle-1l.webp",
+   "bytes": 3760
+  },
+  {
+   "path": "products/wireless-earbuds-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/wireless-earbuds-sm.webp",
+   "bytes": 3838
+  },
+  {
+   "path": "products/wireless-earbuds.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/wireless-earbuds.webp",
+   "bytes": 9352
+  },
+  {
+   "path": "products/wireless-mouse-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/wireless-mouse-sm.webp",
+   "bytes": 3488
+  },
+  {
+   "path": "products/wireless-mouse.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/products/wireless-mouse.webp",
+   "bytes": 8484
+  },
+  {
+   "path": "seasonal/christmas/garland.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/seasonal/christmas/garland.webp",
+   "bytes": 200758
+  },
+  {
+   "path": "seasonal/christmas/header-scene.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/seasonal/christmas/header-scene.webp",
+   "bytes": 54996
+  },
+  {
+   "path": "seasonal/christmas/hero-gifts.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/seasonal/christmas/hero-gifts.webp",
+   "bytes": 61036
+  },
+  {
+   "path": "seasonal/christmas/hero-offer.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/seasonal/christmas/hero-offer.webp",
+   "bytes": 67782
+  },
+  {
+   "path": "seasonal/christmas/hero-rewards.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/seasonal/christmas/hero-rewards.webp",
+   "bytes": 42814
+  },
+  {
+   "path": "seasonal/christmas/holly.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/seasonal/christmas/holly.webp",
+   "bytes": 92470
+  },
+  {
+   "path": "seasonal/christmas/pd-backdrop.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/seasonal/christmas/pd-backdrop.webp",
+   "bytes": 49862
+  },
+  {
+   "path": "seasonal/christmas/pd-stage.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/seasonal/christmas/pd-stage.webp",
+   "bytes": 44734
+  },
+  {
+   "path": "seasonal/christmas/santa-hat.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/seasonal/christmas/santa-hat.webp",
+   "bytes": 39590
+  },
+  {
+   "path": "seasonal/christmas/snow-pines.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/seasonal/christmas/snow-pines.webp",
+   "bytes": 39926
+  },
+  {
+   "path": "seasonal/christmas/snowman.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/seasonal/christmas/snowman.webp",
+   "bytes": 51248
+  },
+  {
+   "path": "seasonal/christmas/tree.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/seasonal/christmas/tree.webp",
+   "bytes": 36560
+  },
+  {
+   "path": "shops/electronics-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/shops/electronics-sm.webp",
+   "bytes": 6764
+  },
+  {
+   "path": "shops/electronics.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/shops/electronics.webp",
+   "bytes": 28162
+  },
+  {
+   "path": "shops/fashion-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/shops/fashion-sm.webp",
+   "bytes": 5700
+  },
+  {
+   "path": "shops/fashion.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/shops/fashion.webp",
+   "bytes": 25240
+  },
+  {
+   "path": "shops/food-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/shops/food-sm.webp",
+   "bytes": 7440
+  },
+  {
+   "path": "shops/food.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/shops/food.webp",
+   "bytes": 35360
+  },
+  {
+   "path": "shops/fruit-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/shops/fruit-sm.webp",
+   "bytes": 9862
+  },
+  {
+   "path": "shops/fruit.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/shops/fruit.webp",
+   "bytes": 52842
+  },
+  {
+   "path": "shops/general-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/shops/general-sm.webp",
+   "bytes": 8890
+  },
+  {
+   "path": "shops/general.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/shops/general.webp",
+   "bytes": 45206
+  },
+  {
+   "path": "shops/grocery-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/shops/grocery-sm.webp",
+   "bytes": 7974
+  },
+  {
+   "path": "shops/grocery.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/shops/grocery.webp",
+   "bytes": 40782
+  },
+  {
+   "path": "shops/medical-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/shops/medical-sm.webp",
+   "bytes": 6050
+  },
+  {
+   "path": "shops/medical.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/shops/medical.webp",
+   "bytes": 25632
+  },
+  {
+   "path": "shops/stationery-sm.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/shops/stationery-sm.webp",
+   "bytes": 8288
+  },
+  {
+   "path": "shops/stationery.webp",
+   "url": "https://cdn.jsdelivr.net/gh/solvenestbussiness-star/nearmart-cdn@main/shops/stationery.webp",
+   "bytes": 39074
+  }
+ ]
+}
